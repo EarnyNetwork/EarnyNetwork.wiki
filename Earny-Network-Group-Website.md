@@ -1,1 +1,1 @@
-Http://.Www.earnygroupofinvestors.durablesites.com
+Http://Www.earnygroupofinvestors.durablesites.com
